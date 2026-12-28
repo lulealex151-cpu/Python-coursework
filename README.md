@@ -1,2 +1,10 @@
 # Python-coursework
-A console-based python program for recording and analyzing student study sessions.
+
+A Python Tkinter app that encrypts and decrypts text using AES in EAX mode.
+
+## Requirements
+- Python 3
+- pycryptodomex: pip install pycryptodomex
+
+## How to run
+python aes_eax.py
